@@ -115,10 +115,15 @@ function populateContent() {
       </a>` : ''}
     </article>`
   ).join('');
+  if (projects.length === 0) {
+    projectsGrid.innerHTML = '<p>New projects are coming in January 2027.</p>';
+  }
 
   // Experience
   const experienceTimeline = document.getElementById('experience-timeline');
-  experienceTimeline.innerHTML = experience.map(exp => 
+  if (experience.length === 0) {
+    experienceTimeline.innerHTML = `<p>My full work history is on <a href="${personal.linkedin}" target="_blank" rel="noreferrer">LinkedIn</a>.</p>`;
+  } else experienceTimeline.innerHTML = experience.map(exp =>
     `<div class="timeline-item">
       <div class="timeline-date">${exp.period} · ${exp.company} · ${exp.location}</div>
       <h3>${exp.role}</h3>
@@ -167,6 +172,10 @@ function populateContent() {
     </div>`
   ).join('');
 
+  // Hide sections that have nothing in them
+  if (publications.length === 0) publicationsList.closest('section').style.display = 'none';
+  if (certifications.length === 0) certificationsList.closest('section').style.display = 'none';
+
   // Contact
   const contactGrid = document.getElementById('contact-grid');
   contactGrid.innerHTML = `
@@ -175,8 +184,8 @@ function populateContent() {
       <a href="mailto:${personal.email}">${personal.email}</a>
     </div>
     <div>
-      <div class="contact-label">Phone</div>
-      <a href="tel:${personal.phone.replace(/[^0-9+]/g, '')}">${personal.phone}</a>
+      <div class="contact-label">LinkedIn</div>
+      <a href="${personal.linkedin}" target="_blank" rel="noreferrer">${personal.linkedin.replace('https://www.', '')}</a>
     </div>
     <div>
       <div class="contact-label">GitHub</div>

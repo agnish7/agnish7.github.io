@@ -3,12 +3,11 @@
     "name": "Agnish Dutta",
     "title": "Generative AI Developer | LLM Systems",
     "tagline": "Building scalable data pipelines and AI-enabled data platforms.",
-    "description": "Generative AI Developer with 6+ years of experience building scalable data pipelines and AI-enabled data platforms using Python, SQL, and AWS. Hands-on experience implementing RAG-based systems and multi-agent workflows to improve knowledge access and operational efficiency. Strong foundation in high-performance data processing and backend systems using C++.",
-    "email": "agnishdutta5@gmail.com",
-    "phone": "+1 (404) 992-7180",
+    "description": "Generative AI engineer building retrieval and multi-agent LLM systems with Python, SQL and AWS, and the evaluations that check them. Before that, three years of high-performance C++ at MathWorks.",
+    "email": "agnish7@gmail.com",
     "github": "https://github.com/agnish7",
-    "linkedin": "https://linkedin.com/in/agnishdutta",
-    "location": "USA",
+    "linkedin": "https://www.linkedin.com/in/agnish-dutta",
+    "location": "Chicago, IL",
     "badges": [
       "RAG & LLM Systems",
       "Multi-Agent Workflows",
@@ -17,16 +16,12 @@
   },
   "stats": [
     {
-      "number": "6+",
-      "label": "Years of engineering experience"
-    },
-    {
       "number": "60%",
-      "label": "Reduction in issue resolution time at Verizon"
+      "label": "Reduction in issue resolution time on the Verizon engagement (EPAM Systems)"
     },
     {
-      "number": "70%",
-      "label": "Improvement in large file read performance at MathWorks"
+      "number": "Up to 70%",
+      "label": "Faster TIFF file reads at MathWorks"
     }
   ],
   "currentFocus": {
@@ -63,7 +58,7 @@
     },
     {
       "title": "High-Performance Systems",
-      "description": "Engineered data I/O workflows in C++ at MathWorks, improving large file read performance by 70% through optimized asynchronous processing for data-intensive production systems."
+      "description": "Worked on C++ image and scientific file I/O at MathWorks (imread/imwrite, TIFF, CDF), including TIFF reads up to 70% faster."
     },
     {
       "title": "Enterprise Data Engineering",
@@ -104,154 +99,8 @@
       "technologies": "Agile, Scrum, Debugging, Performance Optimization"
     }
   ],
-  "projects": [
-    {
-      "title": "AI-Powered Document Retrieval & Processing System",
-      "description": "Document processing workflow using Python and AWS to ingest, organize, and retrieve unstructured content for question-answering and knowledge access.",
-      "tag": "Python - AWS - RAG",
-      "highlights": [
-        "Built end-to-end pipeline for ingesting and retrieving unstructured content for Q&A use cases.",
-        "Implemented retrieval-augmented workflow combining parsing, indexing, and context-aware response generation.",
-        "Designed processing steps for extracting and transforming raw content into structured outputs for analytics and AI applications."
-      ]
-    },
-    {
-      "title": "Multi-Agent Conversation for Disease Diagnosis",
-      "description": "Multi-agent LLM system simulating doctor-patient dialogue for disease diagnosis using agentic conversation patterns and medical reasoning.",
-      "tag": "Python - LLMs - Multi-Agent",
-      "github": "https://github.com/agnish7/multi-agent-conversation-for-disease-diagnosis",
-      "highlights": [
-        "Multi-agent architecture coordinating diagnostic reasoning across specialized agents.",
-        "Agentic conversation patterns for structured medical knowledge retrieval.",
-        "Modular Python pipeline supporting extensible diagnosis workflows."
-      ]
-    },
-    {
-      "title": "Text Analysis Using NLP (Streamlit)",
-      "description": "Interactive Streamlit app for text analytics — sentiment analysis, keyword extraction, and NLP-driven insights on user-supplied text.",
-      "tag": "Python - Streamlit - NLP",
-      "github": "https://github.com/agnish7/text-analysis-using-nlp-streamlit",
-      "highlights": [
-        "Interactive web interface built with Streamlit for real-time text analysis.",
-        "NLP pipeline for sentiment classification and keyword extraction.",
-        "Lightweight deployment-ready architecture for quick experimentation."
-      ]
-    },
-    {
-      "title": "Multimodal Live RAG Voice",
-      "description": "Multimodal RAG system combining voice input with retrieval-augmented generation for live conversational knowledge access.",
-      "tag": "RAG - Voice - Multimodal",
-      "github": "https://github.com/agnish7/multimodal-live-rag-voice",
-      "highlights": [
-        "Combines voice input with retrieval-augmented generation for hands-free Q&A.",
-        "Multimodal approach integrating audio and text for richer context understanding.",
-        "Real-time pipeline supporting live conversational interactions."
-      ]
-    },
-    {
-      "title": "End-to-End Pipeline: Snowflake + dbt + Tableau",
-      "description": "Complete data engineering pipeline using Snowflake for warehousing, dbt for transformation, and Tableau for visualization.",
-      "tag": "Snowflake - dbt - Tableau",
-      "github": "https://github.com/agnish7/end-to-end-pipeline-snowflake-dbt-tableau",
-      "highlights": [
-        "End-to-end data pipeline from ingestion through transformation to visualization.",
-        "dbt models for clean, testable SQL transformations in Snowflake.",
-        "Tableau dashboards for business intelligence and reporting."
-      ]
-    },
-    {
-      "title": "Vulnerability Detection",
-      "description": "Research project on automated software vulnerability detection using machine learning and NLP techniques.",
-      "tag": "Python - TeX - ML - Security",
-      "github": "https://github.com/agnish7/vulnerabilitydetection",
-      "highlights": [
-        "ML-based approach to detecting software vulnerabilities from source code.",
-        "Research paper with comprehensive evaluation and analysis.",
-        "Python pipeline for feature extraction and classification."
-      ]
-    },
-    {
-      "title": "Phoneme Recognition Using GMM",
-      "description": "Gaussian Mixture Model-based phoneme recognition system for speech processing and audio analysis.",
-      "tag": "Python - GMM - Speech",
-      "github": "https://github.com/agnish7/Phoneme-recognition-using-GMM",
-      "highlights": [
-        "GMM-based acoustic modeling for phoneme classification.",
-        "Audio feature extraction and signal processing pipeline.",
-        "Evaluation framework for recognition accuracy benchmarking."
-      ]
-    },
-    {
-      "title": "Single-Class SVM for Speaker Change Detection",
-      "description": "Event detection in audio using single-class SVM for identifying speaker change points in conversations.",
-      "tag": "Python - SVM - Audio",
-      "github": "https://github.com/agnish7/RE-DS902-Single-class-SVM-for-speaker-change-detection.",
-      "highlights": [
-        "Single-class SVM approach for unsupervised speaker change detection.",
-        "Audio segmentation pipeline for conversation analysis.",
-        "Research-driven evaluation on real-world audio datasets."
-      ]
-    },
-    {
-      "title": "Particle Explosion Simulation",
-      "description": "Interactive particle explosion simulation built in C++ demonstrating graphics programming and physics modeling.",
-      "tag": "C++ - Graphics - Simulation",
-      "github": "https://github.com/agnish7/Particle-explosion-simulation",
-      "highlights": [
-        "Real-time particle physics simulation with C++.",
-        "Visual effects rendering with custom graphics pipeline.",
-        "Performance-optimized for smooth interactive visualization."
-      ]
-    }
-  ],
-  "experience": [
-    {
-      "role": "Generative AI Developer - LLM Systems",
-      "company": "Verizon",
-      "location": "GA, USA",
-      "period": "Apr 2024 - Present",
-      "achievements": [
-        "Built scalable data pipelines using Python, SQL, and AWS to process structured and unstructured enterprise data, improving availability for analytics, automation, and AI applications",
-        "Developed retrieval-based system using AWS Bedrock and Kendra, reducing technical issue resolution time by 60% across support workflows",
-        "Designed multi-agent workflows coordinating data ingestion, retrieval, and processing tasks across distributed enterprise production environments",
-        "Created data ingestion and transformation pipelines for documents, logs, and web content, standardizing formats for downstream analytics and ML workflows",
-        "Built automated pipeline for extracting and structuring school calendar data using web crawling and parsing techniques",
-        "Improved data retrieval quality and system reliability by organizing enterprise content for better searchability and contextual matching",
-        "Collaborated with engineering and business teams to translate requirements into scalable data solutions"
-      ],
-      "technologies": "Python, SQL, AWS Bedrock, AWS Kendra, AWS S3, AWS Lambda, Multi-Agent Workflows, RAG"
-    },
-    {
-      "role": "Software Engineer - Data Systems & High-Performance Processing",
-      "company": "MathWorks",
-      "location": "Bengaluru, India",
-      "period": "Jan 2019 - Aug 2022",
-      "achievements": [
-        "Designed high-performance data I/O workflows in C++ for large-scale image and scientific datasets",
-        "Engineered reusable libraries for handling JPG and TIFF data formats, improving performance and maintainability across multiple teams",
-        "Improved large file read performance by up to 70% by optimizing asynchronous I/O workflows",
-        "Extended support for scientific data formats by enhancing CDF processing capabilities, eliminating dependency on external patches",
-        "Built and maintained core data access functionality for reading and writing large datasets",
-        "Diagnosed and resolved complex memory and performance issues using GDB and Valgrind",
-        "Collaborated with product and engineering teams to deliver scalable backend solutions"
-      ],
-      "technologies": "C++, GDB, Valgrind, Asynchronous I/O, JPG, TIFF, CDF, Data Systems"
-    },
-    {
-      "role": "Software Engineer - Data Processing & Backend Systems",
-      "company": "CitiusTech",
-      "location": "Bengaluru, India",
-      "period": "Jul 2016 - Jul 2017",
-      "achievements": [
-        "Developed backend data processing components using C++ and SQL for healthcare analytics and reporting systems",
-        "Contributed to data ingestion and transformation logic for structured datasets, improving pipeline reliability",
-        "Supported debugging and performance testing of backend systems handling large datasets",
-        "Worked with senior engineers on system architecture and feature development aligned with business requirements",
-        "Participated in Agile development processes, contributing to sprint tasks, code reviews, and continuous improvement"
-      ],
-      "technologies": "C++, SQL, Healthcare Analytics, Backend Systems, Agile"
-    }
-  ],
+  "projects": [],
+  "experience": [],
   "education": [
     {
       "degree": "Master of Science in Computer Science",
